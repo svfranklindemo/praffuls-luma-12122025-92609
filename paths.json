@@ -1,20 +1,16 @@
 {
   "mappings": [
-    "/content/luma3/language-masters/en:/",
-    "/content/luma3/language-masters/en/:/en/",
-    "/content/luma3/language-masters/fr/:/fr/",
-    "/content/luma3/language-masters/fr:/fr",
-    "/content/luma3/language-masters/es/:/es/",
-    "/content/luma3/language-masters/es:/es",
-    "/content/luma3/language-masters/ja/:/ja/",
-    "/content/luma3/language-masters/ja:/ja",
-    "/content/luma3/language-masters/de/:/de/",
-    "/content/luma3/language-masters/de:/de",
-    "/content/luma3/configuration:/.helix/config.json",
-    "/content/luma3/metadata:/metadata.json",
-    "/content/luma3/redirects:/redirects.json",
-    "/content/luma3/placeholders:/placeholders.json",
-    "/content/luma3/custom-events:/custom-events.json"
+    "/content/praffuls-luma-12-dec-prod/language-masters/en:/",
+    "/content/praffuls-luma-12-dec-prod/language-masters/en/:/",
+    "/content/praffuls-luma-12-dec-prod/language-masters/en/:/en/",
+    "/content/praffuls-luma-12-dec-prod/configuration:/.helix/config.json",
+    "/content/praffuls-luma-12-dec-prod/metadata:/metadata.json",
+    "/content/praffuls-luma-12-dec-prod/redirects:/redirects.json",
+    "/content/praffuls-luma-12-dec-prod/placeholders:/placeholders.json",
+    "/content/praffuls-luma-12-dec-prod/custom-events:/custom-events.json"
   ],
-  "includes": ["/content/luma3/", "/content/dam/luma3/"]
+  "includes": [
+    "/content/praffuls-luma-12-dec-prod/",
+    "/content/dam/praffuls-luma-12-dec-prod/"
+  ]
 }
